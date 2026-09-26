@@ -75,7 +75,7 @@ claim could derive `So (1 mod 8 == 0)` ≡ `So False` from the file's own
 single consumer (`programStateAlignmentValid`) is now discharged
 per-instance.
 
-See [`AUDIT.adoc`](https://github.com/hyperpolymath/absolute-zero/blob/main/AUDIT.adoc) AUDIT-2026-05-20-#27 for the full
+See [`AUDIT.adoc`](../../AUDIT.adoc) AUDIT-2026-05-20-#27 for the full
 write-up.
 
 ## Open AUDIT items

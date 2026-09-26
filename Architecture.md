@@ -21,15 +21,15 @@ properties from different angles:
 | **Mizar** | Mathematical library | Connection to standard maths corpus |
 
 Multi-prover is intentional: each catches what the others miss. See
-[Proof Systems](Proof-Systems) for the choice rationale.
+[Proof Systems](Proof-Systems.md) for the choice rationale.
 
 ## 2. Interpreter + ABI layer (`src/`, `ffi/`)
 
 * **`src/abi/`** — Idris2 type declarations for the C ABI, with formal
-  alignment + size proofs. See [ABI](ABI).
+  alignment + size proofs. See [ABI](ABI.md).
 * **`src/brainfuck/`, `src/whitespace/`** — interpreter crates in Rust.
-  The former `interpreters/rescript/` Malbolge interpreter (ReScript) was
-  removed in the estate-policy sweep (PR #42); ReScript was banned by the
+  The former `interpreters/affinescript/` Malbolge interpreter (AffineScript) was
+  removed in the estate-policy sweep (PR #42); AffineScript was banned by the
   language policy on 2026-04-30.
 * **`ffi/zig/`** — Zig FFI shim that the Idris2 ABI binds to.
 
@@ -48,7 +48,7 @@ Multi-prover is intentional: each catches what the others miss. See
 
 ECHIDNA is the estate-wide neurosymbolic prover gateway, separate repo.
 absolute-zero calls into it via the `echidna-llm-mcp` BoJ cartridge —
-**never directly**. See [ECHIDNA.adoc](https://github.com/hyperpolymath/absolute-zero/blob/main/ECHIDNA.adoc).
+**never directly**. See [ECHIDNA.adoc](../../ECHIDNA.adoc).
 
 ```
 ┌──────────────────────────┐         ┌──────────────────────────┐
@@ -74,5 +74,5 @@ verification/setup-and-verify.sh
 
 ## Why this taxonomy
 
-The directory layout follows the [RSR-template-repo](https://github.com/hyperpolymath/absolute-zero/blob/main/docs/RSR_OUTLINE.adoc)
-convention. Compliance state is tracked in [RSR_COMPLIANCE.adoc](https://github.com/hyperpolymath/absolute-zero/blob/main/RSR_COMPLIANCE.adoc).
+The directory layout follows the [RSR-template-repo](../RSR_OUTLINE.adoc)
+convention. Compliance state is tracked in [RSR_COMPLIANCE.adoc](../../RSR_COMPLIANCE.adoc).

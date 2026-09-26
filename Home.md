@@ -7,7 +7,7 @@ Copyright (c) Jonathan D.A. Jewell <j.d.a.jewell@open.ac.uk>
 > **Formal Verification of Certified Null Operations: When Doing Nothing Is Everything.**
 
 Welcome to the **absolute-zero** project wiki. This wiki is the human-facing entry
-point; the machine-facing entry point is [`0-AI-MANIFEST.a2ml`](https://github.com/hyperpolymath/absolute-zero/blob/main/0-AI-MANIFEST.a2ml).
+point; the machine-facing entry point is [`0-AI-MANIFEST.a2ml`](../../0-AI-MANIFEST.a2ml).
 
 ## What is a CNO?
 
@@ -26,15 +26,15 @@ of 23+ languages.
 
 | Page | Purpose |
 |------|---------|
-| [Architecture](Architecture) | How the pieces fit together: proofs, interpreters, ABI, ECHIDNA |
-| [Proof Systems](Proof-Systems) | Coq / Lean 4 / Z3 / Agda / Isabelle / Mizar — what each proves and why six |
-| [Verification](Verification) | How to build and verify locally; CI matrix |
-| [ABI](ABI) | Idris2 FFI surface; alignment + size invariants |
-| [Roadmap](Roadmap) | v1.0 → v12.0 trajectory |
-| [Contributing](Contributing) | How to send a PR, conventions, sign-off |
-| [Glossary](Glossary) | CNO, observational reversibility, =st=, Landauer bound, etc. |
-| [FAQ](FAQ) | Common questions |
-| [Audit Trail](Audit-Trail) | Discharged axioms, deleted unsound code, open findings |
+| [Architecture](Architecture.md) | How the pieces fit together: proofs, interpreters, ABI, ECHIDNA |
+| [Proof Systems](Proof-Systems.md) | Coq / Lean 4 / Z3 / Agda / Isabelle / Mizar — what each proves and why six |
+| [Verification](Verification.md) | How to build and verify locally; CI matrix |
+| [ABI](ABI.md) | Idris2 FFI surface; alignment + size invariants |
+| [Roadmap](Roadmap.md) | v1.0 → v12.0 trajectory |
+| [Contributing](Contributing.md) | How to send a PR, conventions, sign-off |
+| [Glossary](Glossary.md) | CNO, observational reversibility, =st=, Landauer bound, etc. |
+| [FAQ](FAQ.md) | Common questions |
+| [Audit Trail](Audit-Trail.md) | Discharged axioms, deleted unsound code, open findings |
 
 ## Status (live)
 
@@ -43,7 +43,7 @@ of 23+ languages.
 * **Lean 4**: `lake build` green (Mathlib) incl. the new `OND` lib; 0 `sorry`.
 * **Agda / Z3 / Isabelle / Mizar**: CNO + OND verified (Agda `OND.agda`; Z3 `ond/OND_checks.smt2`; Isabelle `AbsoluteZero-CNO` session; Mizar `CNO.miz` → empty `.err`).
 * **Idris2 ABI**: `absolute-zero-abi.ipkg` builds clean under 0.8.0.
-* For the authoritative live state, read [`.machine_readable/descriptiles/STATE.a2ml`](https://github.com/hyperpolymath/absolute-zero/blob/main/.machine_readable/descriptiles/STATE.a2ml)
+* For the authoritative live state, read [`.machine_readable/descriptiles/STATE.a2ml`](../../.machine_readable/descriptiles/STATE.a2ml)
 
 **Status note (2026-07-06)** — PR #100 (MERGED) completed both pillars across six
 provers + the Idris ABI: the OND (disclosure) pillar was authored from scratch
@@ -74,4 +74,4 @@ absolute-zero/
 
 ## License
 
-MPL-2.0 (Mozilla Public License 2.0). See [`LICENSE`](https://github.com/hyperpolymath/absolute-zero/blob/main/LICENSE).
+MPL-2.0 (Mozilla Public License 2.0). See [`LICENSE`](../../LICENSE).

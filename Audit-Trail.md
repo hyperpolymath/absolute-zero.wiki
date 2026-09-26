@@ -4,7 +4,7 @@ Copyright (c) Jonathan D.A. Jewell <j.d.a.jewell@open.ac.uk>
 -->
 # Audit Trail
 
-Short summary; the authoritative ledger is [`AUDIT.adoc`](https://github.com/hyperpolymath/absolute-zero/blob/main/AUDIT.adoc).
+Short summary; the authoritative ledger is [`AUDIT.adoc`](../../AUDIT.adoc).
 
 ## Resolved
 
@@ -13,7 +13,7 @@ Short summary; the authoritative ledger is [`AUDIT.adoc`](https://github.com/hyp
 | AUDIT-2026-05-20-#27 | 2026-05-25 | Unsound `alignmentMatchesPlatformWord` Idris2 postulate deleted; `alignedSizeCorrect` isolated into shared `Proofs/DivMod.idr` | PR #41, ADR-009 |
 | AUDIT-2026-05-20-#32 | 2026-05-20 | Deleted unsound `eval_respects_state_eq_{left,right}` axioms; observational reversibility (`=st=`) | PR #32, ADR-008 |
 | AUDIT-2026-05-20-#24 | 2026-05-20 | `eval_deterministic`: Axiom → Theorem via `step_deterministic_strong` | PR #24, ADR-007 |
-| AUDIT-2026-02-05 | 2026-02-05 | License canonicalisation to PMPL-1.0-or-later (79 files) | [archived](https://github.com/hyperpolymath/absolute-zero/blob/main/docs/archive/LICENSE-AUDIT-2026-02-05.adoc) |
+| AUDIT-2026-02-05 | 2026-02-05 | License canonicalisation to PMPL-1.0-or-later (79 files) | [archived](../archive/LICENSE-AUDIT-2026-02-05.adoc) |
 
 ## Open
 

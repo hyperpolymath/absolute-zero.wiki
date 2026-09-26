@@ -40,8 +40,8 @@ including `ond/OND.v` (the OND pillar, OND-1..5, zero axioms). CNO axioms cut
 98→small classified remainder: filesystem/category/QuantumMechanicsExact fully
 discharged; genuine physical postulates kept as tagged `METAL-BOUNDARY`; a few
 class-A items openly labelled; three unsound axioms removed/corrected. See
-[`PROOF-STATUS.adoc`](https://github.com/hyperpolymath/absolute-zero/blob/main/PROOF-STATUS.adoc) and
-[`docs/PROOF-CLASSIFICATION.adoc`](https://github.com/hyperpolymath/absolute-zero/blob/main/docs/PROOF-CLASSIFICATION.adoc).
+[`PROOF-STATUS.adoc`](../../PROOF-STATUS.adoc) and
+[`docs/PROOF-CLASSIFICATION.adoc`](../PROOF-CLASSIFICATION.adoc).
 
 ### `proofs/lean4/`
 * `CNO.lean`, `StatMech.lean`, `CNOCategory.lean`, `LambdaCNO.lean`,
@@ -83,10 +83,10 @@ just verify         # all of the above + ABI + Rust
   consolidated div/mod axioms into shared
   `AbsoluteZero.ABI.Proofs.DivMod`
 
-See [Audit Trail](Audit-Trail) for the full ledger.
+See [Audit Trail](Audit-Trail.md) for the full ledger.
 
 ## Idris2 ABI (the seventh)
 
 The Idris2 surface in `src/abi/` isn't a proof system per se, but
 carries formal alignment + size proofs for the C FFI boundary. See
-[ABI](ABI).
+[ABI](ABI.md).

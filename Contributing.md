@@ -4,16 +4,16 @@ Copyright (c) Jonathan D.A. Jewell <j.d.a.jewell@open.ac.uk>
 -->
 # Contributing
 
-Short summary; the authoritative version is [`CONTRIBUTING.adoc`](https://github.com/hyperpolymath/absolute-zero/blob/main/CONTRIBUTING.adoc) at the root.
+Short summary; the authoritative version is [`../../.github/CONTRIBUTING.md`](../../.github/CONTRIBUTING.md) at the root.
 
 ## Language policy (hard rule)
 
-Read [`docs/CLAUDE.adoc`](https://github.com/hyperpolymath/absolute-zero/blob/main/docs/CLAUDE.adoc) Language Policy section first.
+Read [`docs/CLAUDE.adoc`](../CLAUDE.adoc) Language Policy section first.
 TL;DR:
 
 * **Allowed**: AffineScript, Deno, Rust, Tauri, Dioxus, Gleam, Bash, JavaScript
   (where AffineScript cannot reach), Nickel, Guile Scheme, Julia, OCaml, Ada, Idris2
-* **Banned**: TypeScript, ReScript (banned 2026-04-30 — replaced by
+* **Banned**: TypeScript, AffineScript (banned 2026-04-30 — replaced by
   AffineScript), Node.js, npm/Bun/pnpm/yarn, Go, Python, Java/Kotlin,
   Swift, React Native, Flutter/Dart, Ruby, Perl
 
@@ -44,10 +44,10 @@ just fmt
 ## ADR / Audit trail
 
 * If your change is an **architectural decision** going forward, add an ADR
-  entry to [`.machine_readable/descriptiles/META.a2ml`](https://github.com/hyperpolymath/absolute-zero/blob/main/.machine_readable/descriptiles/META.a2ml)
+  entry to [`.machine_readable/descriptiles/META.a2ml`](../../.machine_readable/descriptiles/META.a2ml)
   (next ADR-NNN).
 * If your change **discharges a postulate / deletes unsound code**, add an
-  AUDIT entry to [`AUDIT.adoc`](https://github.com/hyperpolymath/absolute-zero/blob/main/AUDIT.adoc).
+  AUDIT entry to [`AUDIT.adoc`](../../AUDIT.adoc).
 
 ## PR checklist
 
@@ -56,4 +56,4 @@ just fmt
 * [ ] Tests / proofs updated where relevant
 * [ ] If you touched workflows, all `uses:` references pinned to commit SHAs
 * [ ] If you added a new top-level dir, it's listed in
-  [`RSR_COMPLIANCE.adoc`](https://github.com/hyperpolymath/absolute-zero/blob/main/RSR_COMPLIANCE.adoc)
+  [`RSR_COMPLIANCE.adoc`](../../RSR_COMPLIANCE.adoc)

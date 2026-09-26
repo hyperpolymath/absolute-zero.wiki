@@ -29,7 +29,7 @@ just build-coq        # Coq only
 just build-lean       # Lean 4 only
 just build-agda
 just build-isabelle
-just build-rescript
+just build-affinescript
 just verify           # build + check
 ```
 
@@ -69,7 +69,7 @@ idris2 --check src/abi/Proofs/DivMod.idr
 | Workflow | What it does | Status check name |
 |----------|--------------|--------------------|
 | `rust-ci.yml` | `cargo build --release`, `cargo audit`, coverage | `build`, `security`, `coverage` |
-| `rescript-deno-ci.yml` | `deno lint`, `deno fmt --check`, `deno test`, `rescript build` | `build` |
+| `affinescript-deno-ci.yml` | `deno lint`, `deno fmt --check`, `deno test`, `affinescript build` | `build` |
 | `codeql.yml` | CodeQL static analysis | `check` |
 | `secret-scanner.yml` | trufflehog + gitleaks | `secrets` |
 | `language-policy.yml` | Block new banned-language files | `check` |
@@ -93,8 +93,8 @@ podman run --rm absolute-zero:verify just verify
 
 ## Status as of 2026-07-06 (PR #100)
 
-See [`.machine_readable/descriptiles/STATE.a2ml`](https://github.com/hyperpolymath/absolute-zero/blob/main/.machine_readable/descriptiles/STATE.a2ml)
-and [`PROOF-STATUS.adoc`](https://github.com/hyperpolymath/absolute-zero/blob/main/PROOF-STATUS.adoc) for live status. Summary: both
+See [`.machine_readable/descriptiles/STATE.a2ml`](../../.machine_readable/descriptiles/STATE.a2ml)
+and [`PROOF-STATUS.adoc`](../../PROOF-STATUS.adoc) for live status. Summary: both
 pillars verified across **six provers + Idris** — Coq 14/14, Lean+Mathlib green,
 Agda (CNO+OND), Z3, Isabelle (`AbsoluteZero-CNO`), Mizar (`CNO.miz` empty `.err`),
 Idris ABI builds clean. One-shot: `proofs/verify-all-provers.sh` →
